@@ -20,11 +20,13 @@ pre {
 
 # Program Chair
 
+- Symposium on AI Verification (SAIV) 2027, co-chair
 - Principles of Certification (PoC) workshop @ CAV 2027, co-chair
 - Workshop on Post-AI Formal Methods (P-AI-FM) @ AAAI 2026, co-chair
 
 # Program Committee
 
+- **2028:** POPL
 - **2027:** AAAI, CAV, TACAS, OOPSLA, HSCC
 - **2026:** AAAI, AAAI-DC, TACAS, PLDI, IJCAI-ECAI, NeurIPS, ATVA, SAIV, SETTA
 - **2025:** AAAI, CAV, IJCAI, ECAI, NeurIPS (**Top Reviewer**), VMCAI, ASE, SAIV, SETTA

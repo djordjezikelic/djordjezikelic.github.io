@@ -22,6 +22,23 @@ pre {
 
 # Conference and Journal Papers
 
+# <span style="color:grey">2027</span>
+
+47. **(TACAS 2027)** 33rd International Conference on Tools and Algorithms for the Construction and Analysis of Systems <br/>
+Reward Objectives for Robust (PO) MDPs: A Law-Preserving Equivalence with (Partially Observable) Games <br/>
+Durgam Latha, Dion Reji, Đorđe Žikelić, S. Krishna<br/>
+[coming soon](https://djordjezikelic.github.io/publications/)
+
+46. **(ICLR 2027)** 15th International Conference on Learning Representations  <br/>
+Runtime Monitoring of Supermartingale Certificates <br/>
+Mirco Giacobbe, Thomas A. Henzinger, Konstantin Kueffner, Emily Yu, Đ Žikelić<sup>&dagger;</sup><br/>
+[coming soon](https://djordjezikelic.github.io/publications/)
+
+45. **(ICLR 2027)** 15th International Conference on Learning Representations  <br/>
+Solving Robust POMDPs with Omega-regular Objectives via Partially Observable Stochastic Games <br/>
+Durgam Latha, Dion Reji, S. Akshay, Đorđe Žikelić, S. Krishna<br/>
+[coming soon](https://djordjezikelic.github.io/publications/)
+
 # <span style="color:grey">2026</span>
 
 44. **(ATVA 2026)** 24th International Symposium on Automated Technology for Verification and Analysis <br/>

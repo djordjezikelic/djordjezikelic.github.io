@@ -59,6 +59,14 @@ My research is concerned with designing theories and automated methods for ensur
     
 # News
 
+* <span style="color:grey">December 2026</span>\. I will serve as a PC co-chair for the [Symposium on AI Verification (SAIV) 2027](https://aiverification.org/2027/). SAIV 2027 marks the first edition of SAIV as an independent annual conference. Building on nine years of workshops, we aim to make SAIV a premier venue for AI safety research. We look forward to receiving your best papers and to strengthening the community of researchers working at the intersection of AI and formal verification!
+
+* <span style="color:grey">December 2026</span>\. Reward Objectives for Robust (PO) MDPs: A Law-Preserving Equivalence with (Partially Observable) Games accepted at [TACAS 2027](https://etaps.org/2027/conferences/tacas/).
+
+* <span style="color:grey">December 2026</span>\. Two paper on robust and safe autonomous system control accepted at [ICLR 2027](https://iclr.cc/):
+  - Solving Robust POMDPs with Omega-regular Objectives via Partially Observable Stochastic Games
+  - Runtime Monitoring of Supermartingale Certificates
+
 * <span style="color:grey">July 2026</span>\. Supermartingale Certificates for Parametric MDPs accepted at [ATVA 2026](https://conf.researchr.org/track/aplas-atva-2026/atva-2026).
 
 * <span style="color:grey">July 2026</span>\. Several exciting activities coming up during [FLOC 2026](https://www.floc26.org/):
@@ -81,5 +89,3 @@ Probabilistic Models and Programs](https://sites.google.com/view/frontiers-proba
 * <span style="color:grey">February 2026</span>\. Automating the Refinement of Reinforcement Learning Specifications accepted at [ICLR 2026](https://iclr.cc/).
 
 * <span style="color:grey">December 2025</span>\. I gave an invited talk on "Neural Stochastic Control and Verification with Supermartingale Certificates" at the [QuantFormal](https://quantformal-2025.vercel.app/) workshop at [FSTTCS 2025](https://www.fsttcs.org.in/2025/) in Goa, India. Thank you for the invitation, I very much enjoyed the conference and many insightful discussions.
-
-* <span style="color:grey">October 2025</span>\. We will organise the second **Singapore Programming Languages Summit** on November 24, to be held at SMU. If you are a PL researcher based in Singapore (or will be visiting Singapore at the time), please consider participating and also presenting your work at the summit! More details [here](https://sg-pl-summit.github.io/).
