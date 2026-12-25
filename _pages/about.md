@@ -79,13 +79,3 @@ My research is concerned with designing theories and automated methods for ensur
 Probabilistic Models and Programs](https://sites.google.com/view/frontiers-probabilistic-models/) from June 22 - 26. Jointly organised with S. Akshay and Amir Goharshady.
 
 * <span style="color:grey">April-July 2026</span>\. I will attend [ICLR 2026](https://iclr.cc/) in Rio de Janeiro, Brazil, [PLDI 2026](https://pldi26.sigplan.org/) in Denver, US, and [FLOC 2026](https://www.floc26.org/) in Lisbon, Portugal. If you will be around and would like to catch up or connect, please reach out.
-
-* <span style="color:grey">May 2026</span>\. Automated Approach for Solving Infinite-state Polynomial Reachability Games accepted at [IJCAI 2026](https://2026.ijcai.org/).
-
-* <span style="color:grey">April 2026</span>\. Parallel Abstract Interpretation for Polynomial Programs with Range Bound Assertions accepted at [CAV 2026](https://conferences.i-cav.org/2026/).
-
-* <span style="color:grey">April 2026</span>\. SuperDP: Differential Privacy Refutation via Supermartingales accepted at [PLDI 2026](https://pldi26.sigplan.org/).
-
-* <span style="color:grey">February 2026</span>\. Automating the Refinement of Reinforcement Learning Specifications accepted at [ICLR 2026](https://iclr.cc/).
-
-* <span style="color:grey">December 2025</span>\. I gave an invited talk on "Neural Stochastic Control and Verification with Supermartingale Certificates" at the [QuantFormal](https://quantformal-2025.vercel.app/) workshop at [FSTTCS 2025](https://www.fsttcs.org.in/2025/) in Goa, India. Thank you for the invitation, I very much enjoyed the conference and many insightful discussions.
