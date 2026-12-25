@@ -59,7 +59,7 @@ My research is concerned with designing theories and automated methods for ensur
     
 # News
 
-* <span style="color:grey">December 2026</span>\. I will serve as a PC co-chair for the [Symposium on AI Verification (SAIV) 2027](https://aiverification.org/2027/). SAIV 2027 marks the first edition of SAIV as an independent annual conference. Building on nine years of workshops, we aim to make SAIV a premier venue for AI safety research. We look forward to receiving your best papers and to strengthening the community of researchers working at the intersection of AI and formal verification!
+* <span style="color:grey">December 2026</span>\. I will serve as the PC co-chair for the [Symposium on AI Verification (SAIV) 2027](https://aiverification.org/2027/). SAIV 2027 marks the first edition of SAIV as an independent annual conference. Building on nine years of workshops, we aim to make SAIV a premier venue for AI safety research. We look forward to receiving your best papers and to strengthening the community of researchers working at the intersection of AI and formal verification!
 
 * <span style="color:grey">December 2026</span>\. Reward Objectives for Robust (PO) MDPs: A Law-Preserving Equivalence with (Partially Observable) Games accepted at [TACAS 2027](https://etaps.org/2027/conferences/tacas/).
 
